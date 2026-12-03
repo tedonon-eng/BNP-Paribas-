@@ -2511,6 +2511,277 @@ padding: 17px 15px 14px;
 }
     </style>
   
+<style id="bnp-premium-refresh">
+:root {
+  --green: #063b2e;
+  --green2: #087653;
+  --mint: #eaf5ee;
+  --bg: #f4f7f4;
+  --ink: #172b22;
+  --muted: #718078;
+  --line: #e2ebe4;
+  --gold: #c9a85f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: 920px;
+  padding: 0 16px 120px;
+}
+
+.topbar {
+  background: linear-gradient(
+    135deg,
+    #032d24,
+    #07583f 55%,
+    #0c7656
+  );
+  border-bottom: 2px solid var(--gold);
+  border-radius: 0 0 30px 30px;
+  box-shadow: 0 14px 36px #032d242e;
+  padding: 25px 20px 30px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 26px #0c36230e;
+}
+
+.balance-card {
+  background: linear-gradient(
+    130deg,
+    #0b7956,
+    #07543e 58%,
+    #032f27
+  );
+  border: 1px solid #c9a85f88;
+  border-radius: 25px;
+  padding: 25px;
+  box-shadow: 0 16px 34px #04442f38;
+}
+
+.balance-amount {
+  font-size: clamp(30px, 7vw, 39px);
+  letter-spacing: -1px;
+}
+
+.section-title,
+h2 {
+  color: #123d2e;
+  letter-spacing: -0.3px;
+}
+
+.section-title {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.quick-grid {
+  gap: 11px;
+}
+
+.quick {
+  min-height: 86px;
+  border: 1px solid #e0ece3;
+  border-radius: 17px;
+  background: linear-gradient(145deg, #fff, #eef6f0);
+  color: #07583f;
+  box-shadow: 0 4px 12px #0c362309;
+  font-size: 11px;
+}
+
+.quick:active {
+  transform: scale(.98);
+}
+
+.market-item {
+  padding: 14px 12px;
+  border-radius: 16px;
+  border: 1px solid #e1ebe4;
+  background: linear-gradient(145deg, #fff, #f0f7f2);
+}
+
+.market-item b {
+  color: #087653;
+}
+
+.stat {
+  padding: 16px;
+  border: 1px solid #e3ece5;
+  border-radius: 16px;
+  background: #f7faf7;
+}
+
+.stat strong {
+  color: #123d2e;
+  font-size: 17px;
+}
+
+input,
+textarea,
+select {
+  border: 1px solid #dce7df;
+  border-radius: 13px;
+  background: #fbfdfb;
+  padding: 13px 14px;
+  min-height: 46px;
+  transition: .2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #19835f;
+  box-shadow: 0 0 0 4px #08765319;
+  background: white;
+}
+
+label {
+  color: #365446;
+  margin: 14px 0 7px;
+}
+
+.btn {
+  border-radius: 13px;
+  padding: 13px 17px;
+  background: linear-gradient(135deg, #0b805b, #07583f);
+  box-shadow: 0 5px 13px #07583f22;
+}
+
+.btn-light {
+  background: #eaf5ee;
+  color: #07583f;
+  border: 1px solid #dcebe1;
+  box-shadow: none;
+}
+
+.btn-dark {
+  background: #063b2e;
+}
+
+.id-row {
+  background: #f5f9f6;
+  border: 1px solid #e5eee7;
+  border-radius: 13px;
+}
+
+.pill {
+  background: #e9f5ed;
+  color: #086346;
+  padding: 6px 10px;
+}
+
+.profile-avatar {
+  background: linear-gradient(145deg, #0b7956, #063b2e);
+  border-radius: 18px;
+}
+
+.bottom-nav {
+  left: 12px;
+  right: 12px;
+  bottom: 10px;
+  width: auto;
+  padding: 8px 6px;
+  border: 1px solid #dce9df;
+  border-radius: 22px;
+  background: #ffffffed;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 10px 30px #032d2424;
+}
+
+.bottom-nav button {
+  border-radius: 14px;
+  min-height: 49px;
+}
+
+.bottom-nav button.active {
+  background: #eaf5ee;
+  color: #07583f;
+}
+
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+th {
+  background: #f4f8f5;
+  color: #5f7167;
+}
+
+td,
+th {
+  padding: 13px 11px;
+}
+
+.virtual-note {
+  border-radius: 15px;
+  padding: 14px 15px;
+  background: #fff9eb;
+  border-color: #ead9b4;
+  line-height: 1.65;
+}
+
+@media (min-width: 700px) {
+  main {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .card {
+    padding: 23px;
+  }
+}
+
+@media (max-width: 420px) {
+  main {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .card {
+    padding: 16px;
+    border-radius: 19px;
+  }
+
+  .balance-card {
+    padding: 21px;
+  }
+
+  .quick-grid {
+    gap: 7px;
+  }
+
+  .quick {
+    min-height: 78px;
+    font-size: 9px;
+  }
+
+  .bottom-nav {
+    left: 8px;
+    right: 8px;
+  }
+}
+</style>
+  
 </head>
 <body>
 <main>
